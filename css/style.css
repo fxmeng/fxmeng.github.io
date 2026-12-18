@@ -238,10 +238,16 @@ h3 { margin-bottom: 0.75rem; font-size: clamp(1.45rem, 3vw, 2rem); font-weight: 
 .summary, .authors { margin-bottom: 0.85rem; color: var(--muted); }
 .authors { font-size: 0.91rem; line-height: 1.55; }
 .authors strong { color: var(--ink); }
+.authors sup:has(.dagger) {
+  vertical-align: baseline;
+  top: -0.38em;
+  margin-left: 0.1em;
+  font-size: 0.86em;
+  line-height: 0;
+  font-weight: 600;
+}
 .authors .dagger {
-  margin-left: 0.16em;
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 400;
+  margin-left: 0.1em;
   color: var(--ink);
 }
 sup { position: relative; top: -0.25em; font-size: 0.68em; }
